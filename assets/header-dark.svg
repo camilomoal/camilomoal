@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Camilo Andrés Montañez Aldana — Director of Market Expansion and New Ventures, Bogotá, Colombia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050B1A"/><stop offset="0.55" stop-color="#0A1F3D"/><stop offset="1" stop-color="#123B63"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="0.55" stop-color="#F5C451"/><stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <path id="route" d="M60 292 C 260 250, 380 300, 560 238 S 920 150, 1140 84" fill="none"/>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <g fill="#FFFFFF">
+    <circle cx="980" cy="58" r="2" opacity="0.7"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="120" r="2.5" opacity="0.6"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="96" r="1.8" opacity="0.5"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="220" r="2" opacity="0.5"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="52" r="1.6" opacity="0.6"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="300" r="1.8" opacity="0.4"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <use href="#route" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 10" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" from="180" to="0" dur="6s" repeatCount="indefinite"/>
+  </use>
+  <g>
+    <circle cx="560" cy="238" r="6" fill="#38BDF8"/>
+    <circle cx="560" cy="238" r="6" fill="none" stroke="#38BDF8" stroke-width="2"><animate attributeName="r" values="6;26" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="158" r="6" fill="#F5C451"/>
+    <circle cx="920" cy="158" r="6" fill="none" stroke="#F5C451" stroke-width="2"><animate attributeName="r" values="6;26" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle r="7" fill="#FFFFFF" stroke="#F97316" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+  </g>
+  <text x="70" y="86" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="5" fill="#7DD3FC">BOGOTÁ, COLOMBIA · LATIN AMERICA</text>
+  <text x="68" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="57" fill="#FFFFFF">Camilo Andrés Montañez Aldana</text>
+  <rect x="70" y="176" width="150" height="4" rx="2" fill="url(#gold)"><animate attributeName="width" values="40;150;150" keyTimes="0;0.35;1" dur="4s" repeatCount="indefinite"/></rect>
+  <text x="70" y="222" font-family="Verdana, Geneva, sans-serif" font-size="25" fill="#E2E8F0">Director of Market Expansion &amp; New Ventures</text>
+  <text x="70" y="260" font-family="Verdana, Geneva, sans-serif" font-size="19" fill="#94A3B8">AI · XR · Spatial Computing — turning emerging technology into business</text>
+</svg>
