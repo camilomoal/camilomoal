@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="0.55" stop-color="#F5C451"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs>
+  <line x1="10" y1="12" x2="1190" y2="12" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 10" opacity="0.85"><animate attributeName="stroke-dashoffset" from="180" to="0" dur="6s" repeatCount="indefinite"/></line>
+  <circle cy="12" r="5" fill="#FFFFFF" stroke="#F97316" stroke-width="2.5"><animate attributeName="cx" values="20;1180;20" dur="10s" repeatCount="indefinite"/></circle>
+</svg>
